@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Inventory System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>📦 Product Inventory System</h1>
+
+<!-- Search -->
+<input
+type="text"
+id="search"
+placeholder="Search Product"
+onkeyup="loadProducts()"
+>
+
+<!-- Product Form -->
+
+<form id="productForm">
+
+<input type="text"
+id="name"
+placeholder="Product Name"
+required>
+
+<input type="text"
+id="category"
+placeholder="Category"
+required>
+
+<input type="number"
+id="price"
+placeholder="Price"
+required>
+
+<input type="number"
+id="quantity"
+placeholder="Quantity"
+required>
+
+<button type="submit">
+Save Product
+</button>
+
+</form>
+
+<hr>
+
+<div id="productList"></div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
